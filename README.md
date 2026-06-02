@@ -1,5 +1,5 @@
 # Customer Repurchase Prediction
-### Evolve Machine Learning Bootcamp — Final Project
+### Evolve Machine Learning — Final Project
 
 > **Objective:** Predict which customers are likely to return and purchase again within the next 6 months, and translate those predictions into targeted marketing actions that maximise revenue and minimise campaign spend.
 
@@ -225,5 +225,5 @@ jupyter
 
 ## Author
 
-**Nazmul Farooquee** — Evolve Machine Learning Bootcamp, 2026
+**Nazmul Farooquee** — Evolve Machine Learning, 2026
 GitHub: [github.com/Najam0786](https://github.com/Najam0786)
