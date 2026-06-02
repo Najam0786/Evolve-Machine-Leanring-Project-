@@ -70,23 +70,32 @@ The dataset contains all transactions from a UK-based online retailer between **
 
 ```
 ├── customer_repurchase_prediction.ipynb   ← Main notebook (full pipeline)
-├── Customer_Repurchase_Prediction_Presentation.pptx  ← Final business presentation
-├── chart_confusion_matrix.png             ← Model evaluation chart
-├── chart_country_analysis.png             ← EDA — geographic distribution
-├── chart_feature_importance.png           ← Top predictive features
-├── chart_lift_analysis.png                ← Cumulative gains & lift by decile
-├── chart_model_comparison.png             ← 5-model benchmark comparison
-├── chart_monthly_trend.png                ← Revenue trend over time
-├── chart_orders_per_customer.png          ← Purchase frequency distribution
-├── chart_purchase_gap.png                 ← Days between purchases
-├── chart_revenue_distribution.png         ← Customer revenue distribution
-├── chart_shap_summary.png                 ← SHAP feature importance
-├── chart_target_distribution.png          ← Repurchase label balance
-├── chart_top_products.png                 ← Top revenue products
-├── chart_value_matrix.png                 ← Customer value matrix (2×2)
 ├── requirements.txt                       ← Python dependencies
+├── README.md                              ← Project documentation
 ├── .gitignore                             ← Excludes large data files
-└── ejercicio práctico ML-1.pdf            ← Original project brief
+│
+├── charts/                                ← All generated chart images (13 PNGs)
+│   ├── chart_confusion_matrix.png         ← Model evaluation — confusion matrix
+│   ├── chart_country_analysis.png         ← EDA — geographic distribution
+│   ├── chart_feature_importance.png       ← Top predictive features
+│   ├── chart_lift_analysis.png            ← Cumulative gains & lift by decile
+│   ├── chart_model_comparison.png         ← 5-model benchmark comparison
+│   ├── chart_monthly_trend.png            ← Revenue trend over time
+│   ├── chart_orders_per_customer.png      ← Purchase frequency distribution
+│   ├── chart_purchase_gap.png             ← Days between purchases
+│   ├── chart_revenue_distribution.png     ← Customer revenue distribution
+│   ├── chart_shap_summary.png             ← SHAP feature importance
+│   ├── chart_target_distribution.png      ← Repurchase label balance
+│   ├── chart_top_products.png             ← Top revenue products
+│   └── chart_value_matrix.png             ← Customer value matrix (2×2)
+│
+├── presentation/                          ← Business presentation files
+│   ├── Customer_Repurchase_Prediction_Presentation.pptx  ← Final presentation
+│   └── ejercicio práctico ML-1.pdf        ← Original project brief
+│
+└── data/                                  ← Data files (NOT included — see below)
+    ├── online_retail_II.xlsx              ← Raw dataset (download separately)
+    └── online_retail.pkl                  ← Processed cache (auto-generated)
 ```
 
 ---
@@ -95,7 +104,7 @@ The dataset contains all transactions from a UK-based online retailer between **
 
 ### Prerequisites
 - Python 3.9+
-- The two data files placed in the project root (see [Dataset](#2-dataset))
+- The two data files placed in the `data/` folder (see [Dataset](#2-dataset))
 
 ### Install dependencies
 ```bash

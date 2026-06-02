@@ -1,6 +1,6 @@
 # Large data files — too big for GitHub
-online_retail_II.xlsx
-online_retail.pkl
+data/online_retail_II.xlsx
+data/online_retail.pkl
 
 # Python cache
 __pycache__/
